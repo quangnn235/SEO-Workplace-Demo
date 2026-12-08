@@ -1,0 +1,6 @@
+{
+  "name": "SEO Workspace",
+  "description": "Personal SEO Management and Analysis Platform for managing websites, keyword research, keyword mapping, content briefs, technical audits, and organic search performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
